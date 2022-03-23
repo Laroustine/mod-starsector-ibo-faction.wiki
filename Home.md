@@ -1,1 +1,1 @@
-Welcome to the mod-starsector-ibo-faction wiki!
+Welcome to the IBO Faction wiki!
