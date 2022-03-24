@@ -1,0 +1,1 @@
+This is where every information about new faction and vanilla faction are located.
