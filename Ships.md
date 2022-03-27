@@ -7,6 +7,10 @@ This is where all ships have information.
 
 # Wings
 ### Mobile Worker
+**Not Obtainable trough buying**
+
+
+I don't know what to do with them until I implement Tekkadan as a Faction.
 
 ### Man Rodi | Landman Rodi
 
