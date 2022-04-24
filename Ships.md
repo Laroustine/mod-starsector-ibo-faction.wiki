@@ -27,6 +27,9 @@ I don't know what to do with them until I implement Tekkadan as a Faction.
 #### Ryusei-Go III
 **Not Obtainable trough buying**
 
+#### Riden-Go
+**Not Obtainable trough buying**
+
 ### Graze Custom
 **Not Obtainable trough buying**
 
