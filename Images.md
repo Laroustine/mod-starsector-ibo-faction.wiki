@@ -1,7 +1,7 @@
 # Assets
 ![graze](https://user-images.githubusercontent.com/47363827/159598805-d75a0503-de81-4eed-b9f1-6ddd5b012cea.png)
 
-![shiden](https://user-images.githubusercontent.com/47363827/159598818-03f77cbb-8cd4-497e-a3a7-4687298c80d5.png)
+![shiden](https://user-images.githubusercontent.com/47363827/164999800-e91a5144-10da-47b9-9619-4f07f232e868.png)
 
 ![rodi](https://user-images.githubusercontent.com/47363827/159598832-51885010-e9c0-4d51-affd-14f42f90669a.png)
 
